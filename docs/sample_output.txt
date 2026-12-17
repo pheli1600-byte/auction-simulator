@@ -1,0 +1,58 @@
+EXPERIMENT 1: Revenue equivalence (risk-neutral bidders, no reserve)
+Bidders  Format                          Revenue     Theory  Efficient
+2        First-price sealed bid           0.3338     0.3333     100.0%
+2        Second-price sealed bid          0.3355     0.3333     100.0%
+2        English (ascending clock)        0.3360     0.3333     100.0%
+2        Dutch (descending clock)         0.3333     0.3333     100.0%
+4        First-price sealed bid           0.6008     0.6000     100.0%
+4        Second-price sealed bid          0.5998     0.6000     100.0%
+4        English (ascending clock)        0.6003     0.6000     100.0%
+4        Dutch (descending clock)         0.6003     0.6000     100.0%
+6        First-price sealed bid           0.7141     0.7143     100.0%
+6        Second-price sealed bid          0.7142     0.7143     100.0%
+6        English (ascending clock)        0.7147     0.7143     100.0%
+6        Dutch (descending clock)         0.7136     0.7143     100.0%
+8        First-price sealed bid           0.7778     0.7778     100.0%
+8        Second-price sealed bid          0.7769     0.7778     100.0%
+8        English (ascending clock)        0.7774     0.7778     100.0%
+8        Dutch (descending clock)         0.7773     0.7778     100.0%
+10       First-price sealed bid           0.8184     0.8182     100.0%
+10       Second-price sealed bid          0.8183     0.8182     100.0%
+10       English (ascending clock)        0.8188     0.8182     100.0%
+10       Dutch (descending clock)         0.8179     0.8182     100.0%
+
+EXPERIMENT 2: Reserve price sweep (3 bidders, second-price auction)
+Reserve     Revenue     Theory       Sold  Efficient
+0.00         0.4984     0.5000     100.0%     100.0%
+0.05         0.4986     0.5001     100.0%     100.0%
+0.10         0.4993     0.5008      99.9%      99.9%
+0.15         0.5011     0.5026      99.7%      99.7%
+0.20         0.5041     0.5056      99.2%      99.2%
+0.25         0.5084     0.5098      98.5%      98.5%
+0.30         0.5138     0.5148      97.5%      97.5%
+0.35         0.5193     0.5204      95.8%      95.8%
+0.40         0.5247     0.5256      93.7%      93.7%
+0.45         0.5288     0.5296      90.9%      90.9%
+0.50         0.5312     0.5313      87.6%      87.6%
+0.55         0.5305     0.5291      83.7%      83.7%
+0.60         0.5213     0.5216      78.4%      78.4%
+0.65         0.5081     0.5069      72.7%      72.7%
+0.70         0.4854     0.4828      66.1%      66.1%
+0.75         0.4502     0.4473      58.2%      58.2%
+0.80         0.3998     0.3976      49.1%      49.1%
+0.85         0.3300     0.3311      38.4%      38.4%
+0.90         0.2429     0.2449      26.9%      26.9%
+Theory: the optimal reserve is 0.50 for any number of bidders.
+
+EXPERIMENT 3: Risk-averse bidders (4 bidders, no reserve)
+Risk aversion  Format                          Revenue
+1.00           First-price sealed bid           0.6008
+1.00           Second-price sealed bid          0.5998
+0.75           First-price sealed bid           0.6408
+0.75           Second-price sealed bid          0.5998
+0.50           First-price sealed bid           0.6866
+0.50           Second-price sealed bid          0.5998
+0.25           First-price sealed bid           0.7394
+0.25           Second-price sealed bid          0.5998
+Risk-averse bidders shade first-price bids less, so first-price beats second-price.
+

@@ -1,0 +1,21 @@
+bidders,format,mean_revenue,std_error,theory,efficiency
+2,First-price sealed bid,0.333780,0.000836,0.333333,1.0000
+2,Second-price sealed bid,0.335482,0.001675,0.333333,1.0000
+2,English (ascending clock),0.335984,0.001675,0.333333,1.0000
+2,Dutch (descending clock),0.333280,0.000836,0.333333,1.0000
+4,First-price sealed bid,0.600782,0.000865,0.600000,1.0000
+4,Second-price sealed bid,0.599786,0.001415,0.600000,1.0000
+4,English (ascending clock),0.600286,0.001415,0.600000,1.0000
+4,Dutch (descending clock),0.600279,0.000865,0.600000,1.0000
+6,First-price sealed bid,0.714121,0.000733,0.714286,1.0000
+6,Second-price sealed bid,0.714226,0.001130,0.714286,1.0000
+6,English (ascending clock),0.714723,0.001130,0.714286,1.0000
+6,Dutch (descending clock),0.713623,0.000733,0.714286,1.0000
+8,First-price sealed bid,0.777753,0.000620,0.777778,1.0000
+8,Second-price sealed bid,0.776869,0.000938,0.777778,1.0000
+8,English (ascending clock),0.777362,0.000938,0.777778,1.0000
+8,Dutch (descending clock),0.777254,0.000620,0.777778,1.0000
+10,First-price sealed bid,0.818417,0.000527,0.818182,1.0000
+10,Second-price sealed bid,0.818259,0.000793,0.818182,1.0000
+10,English (ascending clock),0.818753,0.000793,0.818182,1.0000
+10,Dutch (descending clock),0.817916,0.000527,0.818182,1.0000

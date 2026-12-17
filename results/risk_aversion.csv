@@ -1,0 +1,9 @@
+risk_aversion_r,format,mean_revenue,theory_first_price
+1.00,First-price sealed bid,0.600782,0.600000
+1.00,Second-price sealed bid,0.599786,0.600000
+0.75,First-price sealed bid,0.640834,0.640000
+0.75,Second-price sealed bid,0.599786,0.640000
+0.50,First-price sealed bid,0.686608,0.685714
+0.50,Second-price sealed bid,0.599786,0.685714
+0.25,First-price sealed bid,0.739424,0.738462
+0.25,Second-price sealed bid,0.599786,0.738462
